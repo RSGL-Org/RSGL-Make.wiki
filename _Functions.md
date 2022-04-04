@@ -9,7 +9,7 @@ pash - runs commands from the function after running compiling your code
      echo finished
     }
 OS functions - runs function if you’re using that OS or not 
->>>
+>>> a
   linux{
       echo on linux 
     }
