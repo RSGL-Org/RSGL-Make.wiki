@@ -2,8 +2,11 @@ RSGL-Make has two kinds of functions, predefined functions which are ran by and 
 
 Pre-defined functions include
 bash - runs commands in the function 
-       bash{
-     echo hi
+     
+     bash{
+       echo hi
+     }
+
 pash - runs commands from the function after running compiling your code 
 
     pash{
@@ -13,13 +16,30 @@ pash - runs commands from the function after running compiling your code
 OS functions - runs function if you’re using that OS or not 
 
     linux{
+      bash{
       echo on linux 
+      }
     }
     windows{
+      bash{
       echo on windows
+      }
     }
     macos{
+      bash{
       echo on macos
+      }
     }
+
+You can also create your own function with the same syntax, that function can be run by adding an argument for the function to `RSGLMake`
+Ex: 
+
+    func{ 
+      bash{ 
+        echo running function
+      }
+    }
+
+`RSGLMake func`
 
 
