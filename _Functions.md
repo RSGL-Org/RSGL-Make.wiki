@@ -5,12 +5,14 @@ bash - runs commands in the function
        bash{
      echo hi
 pash - runs commands from the function after running compiling your code 
+
     pash{
      echo finished
     }
+
 OS functions - runs function if you’re using that OS or not 
->>> a
-  linux{
+
+    linux{
       echo on linux 
     }
     windows{
@@ -19,5 +21,5 @@ OS functions - runs function if you’re using that OS or not
     macos{
       echo on macos
     }
->>>
+
 
