@@ -5,7 +5,6 @@ bash - runs commands in the function
 ‘’’
 bash{
      echo hi
-}
 ‘’’
 pash - runs commands from the function after running compiling your code 
 ‘’’
@@ -14,7 +13,9 @@ pash{
 }
 ‘’’
 OS functions - runs function if you’re using that OS or not 
+
 ‘’’
+
 linux{
       echo on linux 
 }
