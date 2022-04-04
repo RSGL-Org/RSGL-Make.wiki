@@ -2,28 +2,19 @@ RSGL-Make has two kinds of functions, predefined functions which are ran by and 
 
 Pre-defined functions include
 bash - runs commands in the function 
-‘’’
-bash{
+    bash{
      echo hi
-‘’’
 pash - runs commands from the function after running compiling your code 
-‘’’
-pash{
+    pash{
      echo finished
-}
-‘’’
+    }
 OS functions - runs function if you’re using that OS or not 
-
-‘’’sh
-
     linux{
       echo on linux 
-}
-windows{
+    }
+    windows{
       echo on windows
-}
-macos{
+    }
+    macos{
       echo on macos 
-}
-‘’’
-
+    }
