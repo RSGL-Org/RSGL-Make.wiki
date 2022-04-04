@@ -14,7 +14,7 @@ pash{
 ‘’’
 OS functions - runs function if you’re using that OS or not 
 
-‘’’
+‘’’sh
 
 linux{
       echo on linux 
