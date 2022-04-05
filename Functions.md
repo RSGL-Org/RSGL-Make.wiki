@@ -17,17 +17,17 @@ OS functions - runs function if you’re using that OS or not
 
     linux{
       bash{
-      echo on linux 
+          echo on linux 
       }
     }
     windows{
       bash{
-      echo on windows
+          echo on windows
       }
     }
     macos{
       bash{
-      echo on macos
+          echo on macos
       }
     }
 
@@ -40,6 +40,4 @@ Ex:
       }
     }
 
-`RSGLMake func`
-
-
+`RSGLMake func
