@@ -7,3 +7,5 @@ RSGL-Make has very loose c-like syntax and is very easy to learn and I use. RSGL
 [Variables](https://github.com/RSGL-Org/RSGL-Make/wiki/Variables)
 
 [Functions](https://github.com/RSGL-Org/RSGL-Make/wiki/Functions)
+
+There is also a [project example included in the repo](https://github.com/RSGL-Org/RSGL-Make/tree/main/examples)
