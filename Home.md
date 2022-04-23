@@ -29,3 +29,7 @@ or you can just build if you want to
 You can also built and run the example code with
 
       make example
+
+If you have vscode, you can also install the RSGLMake vscode extension
+
+      make vscode
