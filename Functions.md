@@ -34,23 +34,23 @@ OS functions - runs function if you’re using that OS or not
 There are also two pre-defined functions for checking if a file exists or not 
 
     !path(path){
-        bash{
+            bash{
 		    echo path does not exist
-	}
+	    }
     }
 
     path(path){
-        bash{
+            bash{
 		    echo path exists
-	}
+	    }
     }
 
 example with path
 
     path(./usr/bin/g++){
-        bash{
+            bash{
 		    echo there is g++
-	}
+	    }
     }
 
 You can also create your own function with the same syntax, that function can be run by adding an argument for the function to `RSGLMake`
